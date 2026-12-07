@@ -1,0 +1,13 @@
+{
+  "name": "sm-parfums-api",
+  "version": "1.0.0",
+  "description": "Envoi automatique des commandes et messages de contact S&M PARFUMS par e-mail (aucun compte client).",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js",
+    "check-catalog": "node check-catalog.js ../index.html"
+  },
+  "engines": { "node": ">=18" }
+}

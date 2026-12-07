@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Noir Absolu",
+      "price": 899
+    },
+    {
+      "id": 2,
+      "name": "Rose Éternelle",
+      "price": 849
+    },
+    {
+      "id": 3,
+      "name": "Or Ambré",
+      "price": 899
+    },
+    {
+      "id": 4,
+      "name": "Rubis Impérial",
+      "price": 999
+    },
+    {
+      "id": 5,
+      "name": "Nuit de Marrakech",
+      "price": 929
+    },
+    {
+      "id": 6,
+      "name": "Fleur d’Ivoire",
+      "price": 799
+    },
+    {
+      "id": 7,
+      "name": "Velours Bordeaux",
+      "price": 959
+    },
+    {
+      "id": 8,
+      "name": "Cuir Royal",
+      "price": 979
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Blueprint Render (facultatif) — crée le service d'e-mails en un clic.
+# Vous pouvez aussi tout faire à la main : voir LISEZMOI.md, étape 3.
+services:
+  - type: web
+    name: sm-parfums-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: ALLOWED_ORIGINS
+        value: https://perfume23.github.io
+      - key: RESEND_API_KEY
+        sync: false   # à saisir dans le tableau de bord Render (secret)
+      - key: MAIL_TO
+        sync: false   # adresse qui reçoit les commandes
